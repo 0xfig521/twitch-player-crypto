@@ -1,0 +1,80 @@
+/**
+ * Hacker Style Design System - Sui Overflow 2026 Edition
+ * Modern cyber aesthetic with depth, glassmorphism, and neon accents
+ */
+
+:root {
+  /* Background Colors - Deep Matte & Glass */
+  --hacker-bg: #050505;
+  --hacker-bg-primary: #050505;
+  --hacker-bg-secondary: #0d0d0d;
+  --hacker-bg-tertiary: #141414;
+  --hacker-glass: rgba(20, 20, 20, 0.7);
+
+  /* Neon Colors - Refined for 2026 */
+  --hacker-green: #39ff14;
+  --hacker-cyan: #00f2ff;
+  --hacker-red: #ff3131;
+  --hacker-yellow: #fff700;
+  --hacker-purple: #bc13fe;
+
+  /* Text Colors */
+  --hacker-text-primary: #f8f8f8;
+  --hacker-text-secondary: #a0a0a0;
+  --hacker-text-muted: #555555;
+
+  /* Border Colors */
+  --hacker-border-primary: rgba(57, 255, 20, 0.3);
+  --hacker-border-secondary: #222222;
+
+  /* Enhanced Shadows & Glows */
+  --hacker-shadow-card: 0 4px 20px rgba(0, 0, 0, 0.5);
+  --hacker-shadow-glow-green: 0 0 15px rgba(57, 255, 20, 0.2);
+  --hacker-glow-green: 0 0 15px rgba(57, 255, 20, 0.4), 0 0 30px rgba(57, 255, 20, 0.1);
+  --hacker-glow-cyan: 0 0 15px rgba(0, 242, 255, 0.4);
+
+  /* Spacing & Radius */
+  --hacker-radius-md: 8px;
+  --hacker-radius-lg: 12px;
+}
+
+/* Base Styles */
+.hacker-bg {
+  background-color: var(--hacker-bg-primary);
+  font-family: 'JetBrains Mono', monospace;
+  color: var(--hacker-text-primary);
+}
+
+/* Updated Neon Card */
+.hacker-card {
+  background: var(--hacker-bg-secondary);
+  border: 1px solid var(--hacker-border-secondary);
+  border-radius: var(--hacker-radius-md);
+  padding: 20px;
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+
+.hacker-card:hover {
+  border-color: var(--hacker-border-primary);
+  box-shadow: var(--hacker-shadow-glow-green);
+}
+
+/* Button Refinement */
+.hacker-btn {
+  background: transparent;
+  border: 1px solid var(--hacker-green);
+  color: var(--hacker-green);
+  padding: 10px 20px;
+  border-radius: var(--hacker-radius-md);
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.2s ease;
+}
+
+.hacker-btn:hover {
+  background: var(--hacker-green);
+  color: #000;
+  box-shadow: 0 0 15px var(--hacker-green);
+}
